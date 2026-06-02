@@ -1,0 +1,28 @@
+# Virtual environment
+mcp_venv/
+venv/
+env/
+
+# Database files (contains your expense data)
+*.db
+*.sqlite
+*.sqlite3
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE files
+.vscode/
+.idea/
+
+# OS junk
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Environment variables (if any)
+.env
